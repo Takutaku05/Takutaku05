@@ -26,7 +26,7 @@
 <p align="center">
   <a href="https://github.com/Takutaku05/quiz-studio"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Takutaku05&repo=quiz-studio&description_lines_count=2&theme=tokyonight&hide_border=true" alt="quiz-studio" /></a>
   <a href="https://github.com/gmo-internship-2026-teamb/dopamin-com"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=gmo-internship-2026-teamb&repo=dopamin-com&description_lines_count=2&theme=tokyonight&hide_border=true" alt="dopamin-com" /></a>
-  <a href="https://github.com/Takutaku05/fund-tracker"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Takutaku05&repo=fund-tracker&description_lines_count=2&theme=tokyonight&hide_border=true" alt="fund-tracker" /></a>
+  <a href="https://github.com/Takutaku05/fund-tracker"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Takutaku05&repo=fund-tracker&description_lines_count=2&cache_seconds=86400&theme=tokyonight&hide_border=true" alt="fund-tracker" /></a>
   <a href="https://github.com/Takutaku05/smbc-card-recorder"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Takutaku05&repo=smbc-card-recorder&description_lines_count=2&theme=tokyonight&hide_border=true" alt="smbc-card-recorder" /></a>
 </p>
 
